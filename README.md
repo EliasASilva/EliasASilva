@@ -1,16 +1,23 @@
-## Hi there 👋
+# Elias Silva
 
-<!--
-**EliasASilva/EliasASilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data applied to credit, risk and finance. From pipeline to model to dashboard.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have worked with data and billing for over 5 years. I am currently a Data and Billing Analyst at SBT, using Oracle ERP Cloud (Receivables/Billing) for billing operations and analysis. I am moving into data for financial services, focusing on credit, risk and investments. I study Data Science at FIAP and I am preparing for the ANBIMA CPA and C-Pro certifications.
+
+## Projects
+
+- **[Credit Scoring](https://github.com/EliasASilva/credit-scoring):** credit risk model (WoE/IV scorecard vs. LightGBM) with an approval policy, API and simulator. Approving 80% of applicants cuts the default rate from 6.7% to 2.6%.
+- **Fraud Detection** *(in progress):* medallion data pipeline (bronze, silver, gold) with DuckDB and SQL, XGBoost vs. Isolation Forest, MLflow tracking and drift monitoring.
+- **Market Risk (B3)** *(planned):* automated daily data pipeline with GitHub Actions, VaR/CVaR, backtesting and stress tests, with a Power BI dashboard.
+- **Portfolio Allocation** *(planned):* investor suitability, Markowitz and Black-Litterman optimization and an automated client report.
+
+## Stack
+
+- **Languages:** Python, SQL, R, VBA
+- **Data & ML:** pandas, NumPy, scikit-learn, LightGBM, SHAP
+- **BI & analytics:** Power BI, Excel (advanced)
+- **APIs & apps:** FastAPI, Streamlit
+- **ERP & business:** Oracle ERP Cloud (Receivables, Billing)
+- **Tools:** Git, VS Code, Jupyter
