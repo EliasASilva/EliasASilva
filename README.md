@@ -11,7 +11,7 @@ I have worked with data and billing for over 5 years. I am currently a Data and 
 - **[Credit Scoring](https://github.com/EliasASilva/credit-scoring):** credit risk model (WoE/IV scorecard vs. LightGBM) with an approval policy, API and simulator. Approving 80% of applicants cuts the default rate from 6.7% to 2.6%.
 - **Expected Credit Loss** *(planned)*: extends the credit scoring model to estimate expected loss (PD × LGD × EAD) under Brazil's CMN Resolution 4.966.
 - **Fraud Detection** *(next)*: medallion data pipeline (bronze, silver, gold) with DuckDB and SQL, XGBoost vs. Isolation Forest, MLflow tracking and drift monitoring.
-- **[Market Risk (B3)](https://github.com/EliasASilva/market-risk-b3):** daily automated pipeline (GitHub Actions, DuckDB and SQL in a medallion architecture) that computes VaR and CVaR with three methods, backtested with the Kupiec test and the Basel traffic light. Over 11 years of backtesting, the fat-tailed Monte Carlo model had 27 exceptions against 27.1 expected.
+- **[Market Risk (B3)](https://github.com/EliasASilva/market-risk-b3)**: daily automated pipeline (GitHub Actions, DuckDB and SQL in a medallion architecture) that computes VaR and CVaR with three methods, backtested with the Kupiec test and the Basel traffic light. Over 11 years of backtesting, the fat-tailed Monte Carlo model had 27 exceptions against 27.1 expected. Results feed a Power BI dashboard.
 - **Portfolio Allocation** *(planned)*: investor suitability, Markowitz and Black-Litterman optimization, statistical analysis in R and an automated client report.
 
 ## Stack
